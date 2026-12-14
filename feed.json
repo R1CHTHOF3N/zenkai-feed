@@ -1,9 +1,9 @@
 {
   "data": {
     "global": {
-      "client_version": "6.7.0-964b38e279eef86f0a3f5c52714e8646033b038d195fff92051799f0fa1e8c9a"
+      "client_version": "6.7.5-2e191f7d9e23d08a8162de07d3517182a0e1ca804ba6625470195663a4fd4e24"
     },
-    "issued_at": 1796345240,
+    "issued_at": 1797257576,
     "notice": "",
     "schema": 1,
     "zenkai": {
@@ -15,5 +15,5 @@
       }
     }
   },
-  "sig": "GQpJLk+FQpx972evEAveCu+w4toYemZJVWgirhM0CfalWg6yx5KhTWd949OK+8P4APcwELMPR56j/ZZFwb5EDw=="
+  "sig": "h2IyYs+QaKjWqTMmTUfBlzXq1/cXIAq+nDQ04n8af26YCwoaFvfk5MPg8PdmexIpui4mSiXkvroujEZK/kDXBw=="
 }
