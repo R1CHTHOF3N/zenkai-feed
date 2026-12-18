@@ -3,17 +3,17 @@
     "global": {
       "client_version": "6.7.5-2e191f7d9e23d08a8162de07d3517182a0e1ca804ba6625470195663a4fd4e24"
     },
-    "issued_at": 1797257576,
+    "issued_at": 1797556140,
     "notice": "",
     "schema": 1,
     "zenkai": {
-      "latest": "2.2.0",
-      "notes": "Farm several accounts at the same time, in one window or in several.",
+      "latest": "2.3.0",
+      "notes": "Works again after Dokkan 6.7.5, plus the new Zenkai window.",
       "sha256": {
-        "linux": "a905d2ee22233a52ee08bd24e136bd5a28a239c0c138a65f735786cefd43f643",
-        "windows": "d41cc4d6b2460eee61ab1199d7739403a3d2b53d49231a698bcdfd551f952687"
+        "linux": "e7d34a8dd117beba4d049c3bb651cfe378c3024ba1e43702ae2e7135dbecb26f",
+        "windows": "d612976c34ce4f0dc631a07e3e5c43918f539770da0bd8b0b8bbfd0ab9ed8df9"
       }
     }
   },
-  "sig": "h2IyYs+QaKjWqTMmTUfBlzXq1/cXIAq+nDQ04n8af26YCwoaFvfk5MPg8PdmexIpui4mSiXkvroujEZK/kDXBw=="
+  "sig": "IOs+mGGnFCcuxxaawxBi74BXkXawHhefm8hPUZ7CXjCd0wkbtwN72sWY6TTa3H+nZxbmxftL4sFlSoClw+h4BA=="
 }
